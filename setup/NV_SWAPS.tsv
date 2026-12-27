@@ -1,0 +1,114 @@
+fid	edid	nv_mesh	note	turn
+# Pieces put on New Vegas's own meshes (tools/nv_swap.py, step 3 class A, 17 Dec). One New Vegas object
+# that fits each: same use, near size. Seats and beds take the vanilla FURN's markers. Paths only (no game data).
+# seats
+000849	NVWSMQ00ChairMamaMurphy	meshes\furniture\suburban\subchair01.nif	armchair
+00084F	NVWSNpcBenchFederalistSit01	meshes\furniture\benchsuburban01.nif	bench
+000850	NVWSNPCBenchParkSit01	meshes\furniture\benchurban01.nif	park bench
+000851	NVWSNpcChairAirplaneSit01	meshes\furniture\navalchair01.nif	padded chair
+000852	NVWSNpcChairFederalistOfficeSit01	meshes\furniture\chair01.nif	office chair
+000853	NVWSNpcChairFederalistSit01	meshes\furniture\suburban\subdiningchair.nif	dining chair
+000854	NVWSNpcChairHighTechOfficeChairDirtySit01	meshes\furniture\officeruined\officechairruined01.nif	office chair, dirty
+000855	NVWSNpcChairHighTechRoundChairDirtySit01	meshes\furniture\chair03.nif	round chair
+000856	NVWSNpcChairLounge01AWeathered01OttomanSit01	meshes\furniture\stool01.nif	ottoman: New Vegas has none, a stool
+000857	NVWSNpcChairLounge01AWeathered01Sit01	meshes\furniture\suburban\subchairdirty01.nif	lounge chair, weathered
+000858	NVWSNpcChairLounge01BWeathered01OttomanSit01	meshes\furniture\stool01.nif	ottoman: a stool
+000859	NVWSNpcChairLounge01BWeathered01Sit01	meshes\furniture\suburban\subchairdirty01.nif	lounge chair, weathered
+00085A	NVWSNPCChairMemoryLoungeSit01	meshes\furniture\hotel\hotelchair01.nif	lounge chair
+00085B	NVWSNpcChairModernDomesticSit01	meshes\furniture\suburban\subchair01.nif	armchair
+00085C	NVWSNpcChairModernDomesticSit02	meshes\furniture\suburban\subdiningchair.nif	dining chair
+00085D	NVWSNpcChairModernDomesticSit03	meshes\furniture\suburban\subchair01.nif	armchair
+00085E	NVWSNpcChairPatioSit01	meshes\furniture\chair02.nif	patio chair
+00085F	NVWSNpcChairPlayerHouseRuinKitchenSit01	meshes\furniture\suburban\subdiningchairdirty.nif	kitchen chair
+000860	NVWSNpcChairPlayerHouseRuinKitchenSit02	meshes\furniture\suburban\subdiningchairdirty.nif	kitchen chair
+000861	NVWSNpcChairPlayerHouseRuinKitchenSit03	meshes\furniture\suburban\subdiningchairdirty.nif	kitchen chair
+000862	NVWSNpcChairPlayerHouseRuinSit01	meshes\furniture\suburban\subchairdirty01.nif	armchair, ruined
+000863	NVWSNpcChairVaultSit03	meshes\furniture\vault\chairvault01.nif	vault chair
+000864	NVWSNpcCouchAirplaneSit01	meshes\furniture\suburban\subcouch01.nif	couch
+000865	NVWSNpcCouchAirplaneSit02	meshes\furniture\suburban\subcouch01.nif	couch
+000866	NVWSNpcCouchFederalistSit01	meshes\furniture\suburban\subcouch01.nif	couch
+000867	NVWSNpcCouchLounge01AWeathered01Sit01	meshes\furniture\suburban\subcouchdirty01.nif	couch, weathered
+000868	NVWSNpcCouchLounge01BWeathered01Sit01	meshes\furniture\suburban\subcouchdirty01.nif	couch, weathered
+000869	NVWSNPCCouchMemoryLoungeSit01	meshes\furniture\suburban\subcouch01.nif	couch
+00086A	NVWSNpcCouchModernDomesticSit01	meshes\furniture\suburban\subcouch01.nif	couch
+00086B	NVWSNpcCouchOfficeSit01	meshes\furniture\suburban\subcouchdirty01.nif	couch
+00086C	NVWSNpcCouchPlayerHouseRuinSit01	meshes\furniture\suburban\subcouchdirty01.nif	couch, ruined
+00086D	NVWSNpcStoolDinerIntSit01	meshes\furniture\dinerstool01.nif	diner stool
+00086E	NVWSNpcStoolFederalistSit01	meshes\furniture\stool01.nif	stool
+00086F	NVWSNpcStoolIndustrialMetalSit01	meshes\furniture\stool01.nif	stool
+000870	NVWSNpcStoolModernDomesticSit01	meshes\furniture\stool01.nif	stool
+000871	NVWSNpcStoolPlayerHouseRuinSit01	meshes\furniture\stool01.nif	stool
+000872	NVWSNpcStoolPlayerHouseRuinSit02	meshes\furniture\stool01.nif	stool
+000873	NVWSNpcStoolPlayerHouseRuinSit03	meshes\furniture\stool01.nif	stool
+000874	NVWSNpcStoolStadiumSit01	meshes\furniture\dinerstool01.nif	stool
+# beds
+0009F1	NVWSWorkshopNpcBedGroundSleep01	meshes\furniture\floorbedmatress01.nif	mattress on the ground
+0009F2	NVWSWorkshopNpcBedHospitalBedLay01	meshes\furniture\vault\vbedsingle01.nif	single bed (no New Vegas hospital bed)
+0009F3	NVWSWorkshopNpcBedMetalLay01	meshes\furniture\bedtwin01.nif	metal bed
+0009F4	NVWSWorkshopNpcBedMilitaryCottLay01	meshes\furniture\bedtwin01.nif	metal-frame bed (New Vegas's naval cot hangs from a wall)
+0009F5	NVWSWorkshopNpcBedSleepingBagSleep01	meshes\furniture\bedmattress01.nif	bedroll: a thin mattress
+0009F6	NVWSWorkshopNpcBedVaultLay01	meshes\furniture\vault\vbedsingle01.nif	vault bed
+# tables, desks, storage
+000814	NVWSFancyTableCircle01	meshes\furniture\vault\tableroundvault01.nif	round table
+00081D	NVWSFederalistCoffeeTable01	meshes\furniture\suburban\subcoffeetable01.nif	coffee table
+00081E	NVWSFederalistCoffeeTableSmall01	meshes\furniture\suburban\subendtabledirty01.nif	end table
+00081F	NVWSFederalistFileCabinet01_Prewar	meshes\furniture\officeruined\cabinet01.nif	file cabinet
+000820	NVWSFederalistTableCircle01	meshes\furniture\vault\tableroundvault01.nif	round table
+000821	NVWSFederalistTableLong01	meshes\furniture\suburban\subdiningtabledirty01.nif	dining table
+000822	NVWSFederalistTableSquare01	meshes\furniture\table01.nif	square table
+000817	NVWSFancyTableDinner01	meshes\furniture\suburban\subdiningtabledirty01.nif	dining table
+000818	NVWSFancyTableDinner02	meshes\furniture\suburban\subdiningtabledirty01.nif	dining table
+000819	NVWSFancyTableDinner03	meshes\furniture\vault\tablevault01.nif	long table
+00081B	NVWSFederalistBookcase01	meshes\architecture\generic\genericbookcase01.nif	bookcase
+000835	NVWSHighTechDesk01_Dirty	meshes\furniture\officeruined\desk01.nif	desk
+000836	NVWSHighTechRoundTable01_Dirty	meshes\furniture\vault\tableroundvault01.nif	round table
+000840	NVWSMetalShelf01	meshes\clutter\office\metalshelving01.nif	metal shelf
+000841	NVWSMetalTable01	meshes\furniture\table02.nif	table
+000842	NVWSMetalTable02	meshes\furniture\table01.nif	small table
+000843	NVWSMetalTableRound01	meshes\furniture\vault\tableroundvault01.nif	round table
+000845	NVWSModernDomesticCoffeeTable01_Dirty	meshes\furniture\suburban\subcoffeetabledirty01.nif	coffee table
+000846	NVWSModernDomesticTableLrg01	meshes\furniture\suburban\subdiningtabledirty01.nif	dining table
+000847	NVWSModernDomesticTableMed01	meshes\furniture\dinertable01_nv.nif	table
+000848	NVWSModernDomesticTableSmall01	meshes\furniture\dinertable04_nv.nif	small table
+000876	NVWSOfficeDesk01	meshes\furniture\officeruined\desk01.nif	office desk
+000877	NVWSOfficeFileCabinet01_Prewar	meshes\furniture\officeruined\cabinet01.nif	file cabinet
+000878	NVWSOfficeFileCabinet02	meshes\furniture\officeruined\cabinet01.nif	file cabinet
+000879	NVWSOfficeFileCabinet03	meshes\furniture\officeruined\cabinet01.nif	file cabinet
+00088E	NVWSPlayerHouse_Ruin_CoffeeTable01	meshes\furniture\suburban\subcoffeetabledirty01.nif	coffee table
+000890	NVWSPlayerHouse_Ruin_Dresser01	meshes\furniture\vault\vdresser01.nif	dresser
+000891	NVWSPlayerHouse_Ruin_Dresser02	meshes\furniture\vault\vdresser01.nif	dresser
+000892	NVWSPlayerHouse_Ruin_EndTable01	meshes\furniture\suburban\subendtabledirty01.nif	end table
+000893	NVWSPlayerHouse_Ruin_EndTable02	meshes\furniture\vault\vendtable01.nif	end table
+00084A	NVWSMQ101_Postwar_CribActivator	meshes\furniture\vault\babycrib01.nif	crib
+00088F	NVWSPlayerHouse_Ruin_Crib01_WithMobile	meshes\furniture\vault\babycrib01.nif	crib
+000896	NVWSPlayerHouse_Ruin_Rug01	meshes\clutter\rugs\rugsmall01.nif	rug
+000897	NVWSPlayerHouse_Ruin_Rug02	meshes\clutter\tenpenny\tenpennyrug02.nif	rug
+000898	NVWSPlayerHouse_Ruin_Rug03	meshes\clutter\rugs\ssrug.nif	rug
+000899	NVWSPlayerHouse_Ruin_Rug04	meshes\clutter\nvkhanrugs\nvkhanrug01.nif	rug
+000809	NVWSDaisyRug	meshes\clutter\rugs\rugsmall02.nif	rug
+000832	NVWSFootLocker01	meshes\clutter\footlocker\footlocker01.nif	foot locker
+000833	NVWSGrill01	meshes\clutter\grill\grillaged.nif	barbecue grill
+00083F	NVWSMetalBoxWorkshop	meshes\clutter\office\metalbox01.nif	metal box
+000957	NVWSWorkshop_Prewar_Suitcase_Clothes	meshes\clutter\junk\suitcase01.nif	suitcase
+000958	NVWSWorkshop_Prewar_ToolBox	meshes\clutter\junk\toolbox01.nif	toolbox
+0009D5	NVWSWorkshop_WoodCrate	meshes\clutter\junk\sscratetall.nif	wooden crate
+000813	NVWSEmpty_NukaColaMachine	meshes\clutter\vendingmachine\vendingmachine.nif	Nuka-Cola machine
+000803	NVWSBathroomBathtubBroken01	meshes\clutter\bathroom\bathtub01.nif	bathtub
+000804	NVWSBathroomToiletBroken01	meshes\clutter\bathroom\toilet01.nif	toilet
+0009DE	NVWSWorkshopBrahminFeedTrough	meshes\clutter\bathroom\bathtub01.nif	F4's trough is a bathtub too
+0009ED	NVWSWorkshopJukebox01	meshes\clutter\jukebox\jukeboxclean01.nif	jukebox
+# crops with an exact New Vegas plant (the others are a question: QUESTIONS.md)
+000829	NVWSFloraCornStalk01	meshes\landscape\plants\maize_healthy01.nif	corn: New Vegas's maize
+00082A	NVWSFloraCornStalk02	meshes\landscape\plants\maize_healthyp.nif	corn: New Vegas's maize
+00082B	NVWSFloraGourdVine01	meshes\landscape\plants\nvbuffalogourd_fruited.nif	gourd: New Vegas's buffalo gourd
+# QUESTIONS.md 3a (20 Dec): the crops with no exact New Vegas plant take the nearest New Vegas plant's look; the crop
+# itself (what it gives, its food) stays Fallout 4's
+000828	NVWSFloraCarrotPlant	meshes\landscape\plants\nvpinto_fruited.nif	carrot (3a): a low leafy New Vegas plant
+00082C	NVWSFloraMelonVine01	meshes\landscape\plants\nvbuffalogourd_fruited.nif	melon (3a): a fruited ground vine
+00082D	NVWSFloraMutfruit01	meshes\landscape\plants\nvgoldfingerbanana.nif	mutfruit (3a): a fruiting New Vegas plant
+00082E	NVWSFloraRazorgrain01	meshes\landscape\plants\vault22\vault22horseweed.nif	razorgrain (3a): a tall weed
+00082F	NVWSFloraRazorgrain02	meshes\landscape\plants\vault22\vault22grass.nif	razorgrain (3a): tall grass
+000830	NVWSFloraTatoPlant01	meshes\landscape\plants\nvjalapeno_fruited.nif	tato (3a): the jalapeno plant, fruited
+000831	NVWSFloraTatoPlant02	meshes\landscape\plants\nvjalapeno_healthy.nif	tato (3a): the jalapeno plant
+# 25 Dec: New Vegas's looks along -x from its wall, Fallout 4's along +y
+0008CF	NVWSTaxidermyMolerat01	meshes\clutter\dukovs\mountedmolerathead01.nif	mounted mole rat head	-90

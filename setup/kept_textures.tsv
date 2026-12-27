@@ -1,0 +1,144 @@
+# The surfaces of our pieces that keep Fallout 4's own picture: reviewed one by one, nothing else may (tools/asset_check.py fails on
+# a texture that isn't here, and on a row that no longer holds). nv_repaint.py puts every other surface on New Vegas's textures.
+piece	texture	reason
+NVWSFlagWallBOS	bosflag01	a flag
+NVWSFlagWallInstitute	instituteflag01	a flag
+NVWSFlagWallMinutemen01	flagminutemen01	a flag
+NVWSFlagWallRailroad	flagrailroad01	a flag
+NVWSFlagWallUSA	flag01	a flag
+NVWSRedRocketGasSign01	redrocketgassign01	a sign
+NVWSSignEmployeesHandWash01	signemployeeshandwash	a sign
+NVWSSignEmployeesOnly01	signemployeesonly	a sign
+NVWSSignHardwareElectrical	signhardwareplumbingtoolselectrical	a sign
+NVWSSignHardwarePlumbing	signhardwareplumbingtoolselectrical	a sign
+NVWSSignHardwareTools	signhardwareplumbingtoolselectrical	a sign
+NVWSSignNoSmoking01	nosmokingsign01	a sign
+NVWSSignRestricted01	authorizedsign01	a sign
+NVWSSignRestroom02	restroomsign01	a sign
+NVWSSignRestroomFemale01	restroomsign01	a sign
+NVWSSignRestroomMale01	restroomsign01	a sign
+NVWSSignRestroomWashHands01	restroomsign01	a sign
+NVWSWelcomeMat001	welcomemat	a door mat with words
+NVWSWelcomeMat002	welcomemat	a door mat with words
+NVWSWelcomeMat003	welcomemat	a door mat with words
+NVWSWelcomeMat004	welcomemat	a door mat with words
+NVWSWelcomeMat005	welcomemat	a door mat with words
+NVWSWelcomeMat006	welcomemat	a door mat with words
+NVWSNoTrespassing	signnotrespassing	a sign
+NVWSPictureAbstractRect01Framed01A	paintingabstract01	a painting
+NVWSPictureAbstractRect01Framed01B	paintingabstract02	a painting
+NVWSPictureAbstractRect01Framed01C	paintingabstract03	a painting
+NVWSPictureAbstractRect01Framed01D	paintingabstract04	a painting
+NVWSPictureAbstractRect01Framed01E	paintingabstract05	a painting
+NVWSPictureAbstractRect01Framed01F	paintingabstract06	a painting
+NVWSPictureAbstractRect01Framed01G	paintingabstract07	a painting
+NVWSPictureAbstractRect01Framed01H	paintingabstract08	a painting
+NVWSPictureAbstractRect01Framed01I	paintingabstract09	a painting
+NVWSPictureAbstractRect01Framed01J	paintingabstract10	a painting
+NVWSPictureAbstractRect01Framed01K	paintingabstract11	a painting
+NVWSPictureAbstractRect01Framed02A	paintingabstract12	a painting
+NVWSPictureAbstractRect01Framed02B	paintingabstract13	a painting
+NVWSPictureAbstractRect01Framed02C	paintingabstract14	a painting
+NVWSPictureAbstractRect01Framed02D	paintingabstract15	a painting
+NVWSPictureAbstractRect01Framed02E	paintingabstract16	a painting
+NVWSPictureAbstractRect01Framed02F	paintingabstract17	a painting
+NVWSPictureAbstractRect01Framed02G	paintingabstract18	a painting
+NVWSPictureAbstractRect01Framed02H	paintingabstract19	a painting
+NVWSPictureAbstractRect01Framed02J	paintingabstract21	a painting
+NVWSPictureAbstractRect01Framed02K	paintingabstract22	a painting
+NVWSPictureAbstractRect01Framed02L	paintingabstract23	a painting
+NVWSPictureFrame01A	paintinggeneric01	a painting
+NVWSPictureFrame02A	paintinggeneric02	a painting
+NVWSPictureFrame03A	paintinggeneric03	a painting
+NVWSPictureFrame04A	paintinggeneric04	a painting
+NVWSPictureFrame05A	paintinggeneric05	a painting
+NVWSPictureFrame06A	paintinggeneric12	a painting
+NVWSPictureFrame07A	paintinggeneric21	a painting
+NVWSPictureFrameModern01A	paintinggeneric31	a painting
+NVWSPictureFrameModern02A	paintinggeneric24	a painting
+NVWSPictureFrameModern03A	paintinggeneric22	a painting
+NVWSPictureFrameModern04A	paintinggeneric23	a painting
+NVWSPictureFrameModern05A	paintinggeneric32	a painting
+NVWSPictureFrameModern06A	paintinggeneric30	a painting
+NVWSPictureFramePortrait01	paintingportraits01	a painting
+NVWSPictureFramePortrait02	paintingportraits02	a painting
+NVWSPictureFramePortrait03	paintingportraits03	a painting
+NVWSPictureFramePortrait04	paintingportraits04	a painting
+NVWSPictureFramePortrait05	paintingportraits05	a painting
+NVWSPictureFramePortrait06	paintingportraits06	a painting
+NVWSPictureFramePortrait07	paintingportraits07	a painting
+NVWSPictureFrameRect01A	paintinggeneric07	a painting
+NVWSPictureFrameRect02A	paintinggeneric08	a painting
+NVWSPictureFrameRect03A	paintinggeneric10	a painting
+NVWSPictureFrameRect04A	paintinggeneric13	a painting
+NVWSPictureFrameRect05A	paintinggeneric14	a painting
+NVWSPictureFrameRect06A	paintinggeneric15	a painting
+NVWSPictureFrameRect07A	paintinggeneric20	a painting
+NVWSSignClutterK01	signclutter02	a sign
+NVWSSignClutterK01	signgenericsheet01	a sign
+NVWSSignClutterK02	signclutter02	a sign
+NVWSSignClutterK02	signgenericsheet01	a sign
+NVWSSignClutterK03	signclutter02	a sign
+NVWSSignClutterK03	signgenericsheet01	a sign
+NVWSSignClutterK04	signclutter02	a sign
+NVWSSignClutterK04	signgenericsheet01	a sign
+NVWSSignClutterK05	signclutter02	a sign
+NVWSSignClutterK05	signgenericsheet02	a sign
+NVWSSignClutterK06	signclutter02	a sign
+NVWSSignClutterK06	signgenericsheet02	a sign
+NVWSSignClutterK07	signclutter02	a sign
+NVWSSignClutterK07	signgenericsheet02	a sign
+NVWSSignClutterK08	signclutter02	a sign
+NVWSSignClutterK08	signgenericsheet02	a sign
+NVWSSignClutterL02	signclutter02	a sign
+NVWSSignClutterL02	signgenericsheet03	a sign
+NVWSSignClutterM01	signclutter02	a sign
+NVWSSignClutterM01	signgenericsheet04	a sign
+NVWSSignClutterM02	signclutter02	a sign
+NVWSSignClutterM02	signgenericsheet04	a sign
+NVWSSignDrugs01	signdrugs01	a sign
+NVWSSignGenLiqours02	lettersheet01	a sign
+NVWSSignGenLiqours02	signgenericcolor01	a sign
+NVWSSignPoliceGeneric03	signgeneric01	a sign
+NVWSWorkshopArtillery	edgetrim01	hidden: the artillery isn't converted (the creator)
+NVWSWorkshopArtillery	largemortar01	hidden: the artillery isn't converted (the creator)
+NVWSWorkshopBar01	workshopvendorsignbar01	the store's board
+NVWSWorkshopBar01Counter	signclutter02intact	the store's board
+NVWSWorkshopBar02	workshopvendorsignbar01	the store's board
+NVWSWorkshopBar02Counter	signclutter02intact	the store's board
+NVWSWorkshopBar03	workshopvendorsignbar01	the store's board
+NVWSWorkshopBar03Counter	signclutter02intact	the store's board
+NVWSWorkshopFastTravelTarget	welcomemat	a door mat with words
+NVWSWorkshopPortraitCabot01	paintingcabotprewar01	a painting
+NVWSWorkshopPortraitCabot02	paintingcabotprewar02	a painting
+NVWSWorkshopPortraitCabot03	paintingcabotprewar03	a painting
+NVWSWorkshopStoreArmor01	workshopvendorsignarmor01	the store's board
+NVWSWorkshopStoreArmor01Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreArmor02	workshopvendorsignarmor01	the store's board
+NVWSWorkshopStoreArmor02Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreArmor03	workshopvendorsignarmor01	the store's board
+NVWSWorkshopStoreArmor03Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreClinic01	workshopvendorsignclinic01	the store's board
+NVWSWorkshopStoreClinic01Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreClinic02	workshopvendorsignclinic01	the store's board
+NVWSWorkshopStoreClinic02Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreClinic03	workshopvendorsignclinic01	the store's board
+NVWSWorkshopStoreClinic03Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreClothing01	workshopvendorsignclothing01	the store's board
+NVWSWorkshopStoreClothing01Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreClothing02	workshopvendorsignclothing01	the store's board
+NVWSWorkshopStoreClothing02Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreClothing03	workshopvendorsignclothing01	the store's board
+NVWSWorkshopStoreClothing03Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreMisc01	workshopvendorsigngeneral01	the store's board
+NVWSWorkshopStoreMisc01Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreMisc02	workshopvendorsigngeneral01	the store's board
+NVWSWorkshopStoreMisc02Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreMisc03	workshopvendorsigngeneral01	the store's board
+NVWSWorkshopStoreMisc03Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreWeapon01	workshopvendorsignweapons01	the store's board
+NVWSWorkshopStoreWeapon01Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreWeapon02	workshopvendorsignweapons01	the store's board
+NVWSWorkshopStoreWeapon02Counter	signclutter02intact	the store's board
+NVWSWorkshopStoreWeapon03	workshopvendorsignweapons01	the store's board
+NVWSWorkshopStoreWeapon03Counter	signclutter02intact	the store's board

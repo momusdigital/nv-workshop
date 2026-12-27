@@ -1,0 +1,7 @@
+*.dll
+*.exe
+__pycache__/
+setup/deps/
+setup/rulings/
+work/
+.DS_Store
