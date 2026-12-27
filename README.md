@@ -49,6 +49,20 @@ released `NVWorkshopSetup.exe` has them inside, under `nvws/rulings`.
 
     python setup/tools/firstrun/build.py --help
 
+**The released `NVWorkshopSetup.exe`** is those scripts and their libraries packed into one file with PyInstaller 6.22.3, on Windows Python 3.12.10 (NumPy 2.5.5, SciPy 1.18.1,
+Pillow 13.0.0), under Wine. Lay out a folder `nvws` with `tools`, `lanes`, `f4conv`, `NV_SWAPS.tsv` and `kept_textures.tsv` from `setup/`, `pyffi` and `nifgen` in `nvws/deps`, the ten tables in
+`nvws/rulings`, and the two version numbers in `nvws/version.txt`. Beside it goes `setup/tools/firstrun/nvws_setup.py`, with imports of the modules the scripts use. Then:
+
+    python -m PyInstaller --noconfirm --clean --onefile --console --name NVWorkshopSetup --python-option hash_seed=0 ^
+        --paths . --add-data "nvws;nvws" --collect-submodules scipy.ndimage --collect-submodules scipy.spatial ^
+        --collect-submodules scipy.sparse nvws_setup.py
+
+The scripts and tables sit in it as plain files, the scripts without their comments, so any PyInstaller unpacker shows what the program runs. It reads both games' folders, writes to its
+work folder and to the place you choose, and reads the registry to find the games. Our scripts open no network connection, change nothing in the registry and ask for no administrator rights.
+
+One-file Python programs are often flagged by virus scanners. On 27 December 2026 one of VirusTotal's 65 scanners flagged the
+[0.1.0 zip](https://www.virustotal.com/gui/file/a5bfeed1c6d806d91aebf0741b904c65b0657fa04b12c49c5ac01e8b4e9851ed).
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE). Fallout 4 and Fallout: New Vegas belong to Bethesda Softworks; this project isn't connected to them.
