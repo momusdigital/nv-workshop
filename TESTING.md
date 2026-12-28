@@ -1,6 +1,6 @@
 # How NV Workshop 0.1.0 was tested, and what wasn't
 
-Short version: scripts have tested nearly all of it in the real game on Linux. A person has tried some of it. Nobody has tried any of it on Windows.
+Short version: scripts have tested nearly all of it in the real game on Linux. A person has tried some of it. On Windows only the setup program has run, on one PC.
 
 ## What was tested, and how
 
@@ -15,16 +15,20 @@ Short version: scripts have tested nearly all of it in the real game on Linux. A
   and built, wired, saved and loaded through real keys.
 - **The setup program as it ships**, run whole from an empty folder under Wine on Linux. It took 27 minutes, wrote 4,084 files (380 MB) and stopped with no error. What it built was compared file by file with the build the tests ran on:
   the same but for the version, the order of some records, and three see-through copies made of one part instead of two.
+- **The setup program on Windows** (27 and 28 December 2026): the zip from GitHub on one Windows 11 PC, with game files copied there, not installed from a store.
+  With Fallout 4 1.10.163 it wrote the same 4,084 files as on Linux, but for the order of some collision points in six meshes and three small text files. With the version Steam gives you today,
+  whose archives have a newer format, it converted all 571 pieces and skipped none. About 22 minutes each. One more run stopped at the last check and installed nothing, as it should:
+  that PC's New Vegas had lost 418 of its own meshes.
 - **By hand:** a few hours of play on Linux, in settlements a script had built: building, scrapping, repairing, and raids by raiders and super mutants. That play found
   faults that no script had, which is why we ask for yours.
 
 ## What wasn't
 
-- **Windows.** Neither the setup program nor the game with this mod has run on it.
+- **The game with this mod on Windows.** Mod Organizer 2, Vortex and games installed from a store haven't been tried there with the setup program either.
 - **A settlement from nothing to a working town, by hand.**
 - Everything under "Nobody has tried this yet" in [KNOWN_ISSUES.md](KNOWN_ISSUES.md).
 - Tale of Two Wastelands, other languages than English, and most other big mods.
-- Any Fallout 4 but version 1.10.163. The 2024 update gave its archives a newer format: the setup program is written to read it, and was only tried on small archives we made
-  ourselves. It checks what it finds and stops with a message if something is missing.
+- Pieces made from today's Fallout 4, in the game: every test above played with pieces from version 1.10.163. We compared some textures and icons from both, and the differences are too small to see.
+- Fallout 4 from GOG, Epic or the Microsoft Store.
 
 The test scripts need a harness that isn't public yet, so they aren't in this repository.

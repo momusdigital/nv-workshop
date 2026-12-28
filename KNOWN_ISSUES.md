@@ -7,9 +7,8 @@ converted from your copy by the setup program). New Vegas Anti Crash is strongly
 
 Scripts have run all of it in the real game, many times. No person has, so expect rough edges, and please tell us what you find:
 
-- **The setup program on Windows.** Every run so far was on Linux, under Wine.
-- **Today's Fallout 4.** We converted from version 1.10.163, from before the 2024 update. The setup program is written to read the newer files too, but we
-  have none to try it on.
+- **Pieces made from today's Fallout 4, in the game.** The setup converts all 571 from it, but we have only played with pieces made from version 1.10.163.
+- Fallout 4 from GOG, Epic or the Microsoft Store.
 - The game itself on Windows with this mod: we play on Linux, under Proton.
 - A settlement from an empty place to a working one, by hand, over many days. Our own play was in bases that a script had built.
 - Giving settlers jobs and beds, sending them to another settlement, and new settlers coming by the radio beacon.

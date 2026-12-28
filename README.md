@@ -5,7 +5,7 @@ Fallout 4's pieces, wire up power, and settlers move in, work, trade and get rai
 
 **This is a 0.x release and it isn't finished.**
 
-- **The setup program has never run on a real Windows PC**, only on Linux under Wine.
+- **The setup program has finished on one real Windows PC so far.** The game with this mod hasn't been started on Windows: we play on Linux.
 - **Much of it has only been tested by scripts** that drive the real game. Nobody has yet played a settlement from an empty lot to a working town by hand.
 - **There are faults we know of.** [KNOWN_ISSUES.md](KNOWN_ISSUES.md) has them, and the list of what no person has tried.
 

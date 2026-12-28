@@ -7,7 +7,7 @@ This is an early beta, so a report from a real game is worth as much as a fix. C
 Open an issue with what happened, what you expected, and:
 
 - **for the setup program:** `%LOCALAPPDATA%\NVWorkshop\work\setup.log`, your Windows version, and where the games are from (Steam, GOG, Epic, another
-  language). If it worked on your Windows PC, please say so as well: we have never seen it run there;
+  language). If it worked on your Windows PC, please say so as well: we have only seen it on one;
 - **for the game:** `NVWorkshop.log` from New Vegas's own folder, the settlement, what you did just before, and your xNVSE plugins;
 - **for a crash:** also `nvac.log` or your crash logger's log.
 

@@ -6,7 +6,8 @@ wires, crops, water, stores and laser turrets. Settlers move in, work, trade, an
 **This is not a finished mod.** It is a 0.x release, and by installing it you are one of its first testers. Sorry about that: we
 are too few to play all of it ourselves.
 
-- **The setup program has never run on a real Windows PC**, only on Linux under Wine. It is the part most likely to fail.
+- **The setup program has finished on one real Windows PC so far**, and we haven't started the game with this mod on Windows. The setup is
+  still the part most likely to fail.
 - **Large parts have only been tested by scripts**, never by a person playing: settlers' jobs, shops, supply lines, raids while you are away.
 - **Known faults are in it.** KNOWN ISSUES lists them, and what nobody has tried yet.
 - **Don't use it on a save you care about.** Make a save before you install it, and keep it.
@@ -16,11 +17,42 @@ Tell us what breaks, what feels wrong and what you would do differently; harsh i
 ## What you need
 
 - Fallout: New Vegas 1.4.0.525
-- xNVSE 6.4 or later, and JIP LN NVSE
-- Your own copy of Fallout 4 (any store) on the same computer. Its pieces are converted from your files; nothing from
-  either game is in this download. No New Vegas or Fallout 4 DLC is needed.
+- xNVSE 6.4 or later (https://github.com/xNVSE/NVSE/releases), and JIP LN NVSE (https://www.nexusmods.com/newvegas/mods/58277)
+- Your own copy of Fallout 4 on the same computer. Tried with the version Steam gives you today (December 2026) and with the old
+  1.10.163: both convert all pieces, so there is no need to downgrade. The pieces are converted from your files; nothing from either game
+  is in this download. No New Vegas or Fallout 4 DLC is needed.
 - About 2.5 GB of free space
 - Recommended: New Vegas Anti Crash
+
+## If the setup can't use your Fallout 4
+
+Any version should do. If the setup stops on one of Fallout 4's files, let Steam verify Fallout 4's files first and run it again. If it
+still stops, please tell us, and use the files of version 1.10.163 (from before the April 2024 update), which we made this with. On Steam
+you can download them beside your game: your installed Fallout 4 stays as it is. You need about 27 GB free until the setup is done.
+
+1. Press Windows + R, type `steam://open/console` and press Enter. Steam opens with a Console tab.
+2. Paste these one at a time, and wait until the console says that the download is complete before the next:
+
+       download_depot 377160 377161 7497069378349273908
+       download_depot 377160 377163 5819088023757897745
+       download_depot 377160 377164 2178106366609958945
+
+   (5, 18 and 3 GB. The console says "Depot download complete" and the folder when each one is done.)
+3. Make a folder, like `D:\Fallout 4 old`. Steam put the downloads into `steamapps\content\app_377160` in its own folder, usually
+   `C:\Program Files (x86)\Steam`. Move what is inside the three `depot_...` folders there into yours, **in this order**: `depot_377161`,
+   `depot_377163`, `depot_377164`. The `Data` folders become one. When Windows says that `Fallout4 - Meshes.ba2` is already there, choose
+   Replace: the second one is the right one. `D:\Fallout 4 old\Data\Fallout4.esm` must be there at the end.
+4. The setup would pick your installed Fallout 4 by itself, so tell it about the old one. Open the folder with `NVWorkshopSetup.exe`, click
+   into the address bar, type `cmd`, press Enter, and run:
+
+       NVWorkshopSetup.exe --f4-data "D:\Fallout 4 old\Data"
+
+   Started like this it asks nothing and builds into New Vegas's `Data` folder. With Mod Organizer 2, add your mod's folder at the end
+   of that line: `--out "D:\MO2\mods\NV Workshop pieces"`.
+5. When it says done, you can delete `D:\Fallout 4 old` and the `app_377160` folder.
+
+A "downgrader" that only swaps `Fallout4.exe` isn't enough: the setup reads the `.ba2` archives and `Fallout4.esm`, not the program.
+The steps are for Steam. We have not tried Fallout 4 from GOG, Epic or the Microsoft Store: please tell us how it went.
 
 ## Install
 
